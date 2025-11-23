@@ -1,0 +1,420 @@
+[
+  {
+    "nome": "Mulheres que correm com os lobos",
+    "descricao": "Um livro que explora a psique feminina através de mitos e histórias.",
+    "autor": "Clarissa Pinkola Estés",
+    "data_lancamento": 2018,
+    "link": "https://www.amazon.com.br/Mulheres-que-Correm-com-Lobos/dp/853252978X",
+    "imagem": "img/Mulheres_que_correm_com_os_lobos.jpg",
+    "tags": [
+      "Psicologia",
+      "Feminino",
+      "Mitologia",
+      "Autoconhecimento"
+    ]
+  },
+  {
+    "nome": "História da Origem da Consciência",
+    "descricao": "Um estudo sobre os estágios arquetípicos da consciência humana.",
+    "autor": "Erich Neumann",
+    "data_lancamento": 1990,
+    "link": "https://www.amazon.com.br/Hist%C3%B3ria-Origem-Consci%C3%AAncia-Erich-Neumann/dp/8531601967",
+    "imagem": "img/Historia_das_origens_da_consciencia.jpg",
+    "tags": [
+      "Psicologia",
+      "Mitologia",
+      "Filosofia",
+      "Arquetipos"
+    ]
+  },
+  {
+    "nome": "O Herói de Mil Faces",
+    "descricao": "Uma análise da jornada do herói em diferentes mitologias e culturas.",
+    "autor": "Joseph Campbell",
+    "data_lancamento": 1949,
+    "link": "https://www.google.com/url?sa=i&url=https%3A%2F%2Falmadoslivros.pt%2Fproducts%2Fo-heroi-de-mil-faces%3Fsrsltid%3DAfmBOoo-QcYBzVl28yiP0--hEnQgjj0D7MdKZk6GPE6pqXHlztvixxZ3&psig=AOvVaw3ZJFM3I6Oa8lPP5U84D34N&ust=1763926917442000&source=images&cd=vfe&opi=89978449&ved=0CBUQjRxqFwoTCICIn4fChpEDFQAAAAAdAAAAABAE",
+    "imagem": "img/O_heroi_de_mil_faces.jpg",
+    "tags": [
+      "Mitologia",
+      "Psicologia",
+      "Antropologia",
+      "Jornada do Herói"
+    ]
+  },
+  {
+    "nome": "Assim Falou Zaratustra",
+    "descricao": "Uma obra filosófica que explora conceitos como o eterno retorno e o super-homem.",
+    "autor": "Friedrich Nietzsche",
+    "data_lancamento": 1883,
+    "link": "https://www.amazon.com.br/Assim-falou-Zaratustra-Friedrich-Nietzsche/dp/8579026942",
+    "imagem": "img/Assim_falou_zaratustra.jpg",
+    "tags": [
+      "Filosofia"
+    ]
+  },
+  {
+    "nome": "O Livro Tibetano do Viver e do Morrer",
+    "descricao": "Um guia sobre a natureza da vida, da morte e do morrer na tradição budista tibetana.",
+    "autor": "Sogyal Rinpoche",
+    "data_lancamento": 1992,
+    "link": "https://www.amazon.com.br/Livro-Tibetano-Viver-Morrer/dp/8531606470",
+    "imagem": "img/O_livro_tibetano_do_viver_e_do_morrer.jpg",
+    "tags": [
+      "Budismo",
+      "Espiritualidade",
+      "Morte"
+    ]
+  },
+  {
+    "nome": "O Poder do Hábito",
+    "descricao": "Explora a ciência por trás de por que fazemos o que fazemos na vida e no trabalho, e como podemos mudar nossos hábitos para alcançar o sucesso.",
+    "autor": "Charles Duhigg",
+    "data_lancamento": "2012",
+    "link": "https://www.exemplo.com/poderdohabito",
+        "imagem": "img/O_poder_do_habito.jpeg",
+    "tags": [
+      "Autoajuda",
+      "Psicologia",
+      "Produtividade",
+      "Negócios"
+    ]
+  },
+  {
+    "nome": "1984",
+    "descricao": "Um clássico da ficção distópica que retrata um futuro sombrio de vigilância totalitária e manipulação do pensamento.",
+    "autor": "George Orwell",
+    "data_lancamento": "1949",
+    "link": "https://www.exemplo.com/1984",
+    "imagem": "img/1984.png",
+    "tags": [
+      "Ficção",
+      "Distopia",
+      "Clássico",
+      "Política",
+      "Suspense"
+    ]
+  },
+  {
+    "nome": "A Sutil Arte de Ligar o F*da-se",
+    "descricao": "Um guia de autoajuda contra-intuitivo que sugere que a chave para uma vida melhor é parar de tentar ser 'positivo' o tempo todo e abraçar a imperfeição.",
+    "autor": "Mark Manson",
+    "data_lancamento": "2016",
+    "link": "https://www.exemplo.com/sutilartedeligar",
+    "imagem": "img/A_sutil_arte_de_ligar_o_foda-se.jpg",
+    "tags": [
+      "Autoajuda",
+      "Desenvolvimento Pessoal",
+      "Psicologia",
+      "Comportamento"
+    ]
+  },
+  {
+    "nome": "O Nome do Vento",
+    "descricao": "Primeiro volume da aclamada série 'A Crônica do Matador do Rei', narrando a juventude e ascensão do lendário Kvothe.",
+    "autor": "Patrick Rothfuss",
+    "data_lancamento": "2007",
+    "link": "https://www.exemplo.com/onomedovento",
+    "imagem": "img/O_Nome_do_Vento.jpg",
+    "tags": [
+      "Ficção",
+      "Fantasia",
+      "Aventura",
+      "Épico"
+    ]
+  },
+  {
+    "nome": "Rápido e Devagar: Duas Formas de Pensar",
+    "descricao": "Daniel Kahneman explica como a mente é moldada por dois sistemas: um rápido, intuitivo e emocional; e um lento, deliberativo e lógico.",
+    "autor": "Daniel Kahneman",
+    "data_lancamento": "2011",
+    "link": "https://www.exemplo.com/rapidoedevagar",
+    "imagem": "img/Rápido_e_Devagar_Duas_Formas_de_Pensar.webp",
+    "tags": [
+      "Psicologia",
+      "Autoajuda",
+      "Ciência",
+      "Comportamento"
+    ]
+  },
+  {
+    "nome": "Cem Anos de Solidão",
+    "descricao": "Uma obra-prima do realismo mágico que narra a saga da família Buendía ao longo de sete gerações na cidade fictícia de Macondo.",
+    "autor": "Gabriel García Márquez",
+    "data_lancamento": "1967",
+    "link": "https://www.exemplo.com/cemanosdesolidao",
+    "imagem": "img/Cem_Anos_de_Solidão.webp",
+    "tags": [
+      "Ficção",
+      "Clássico",
+      "Realismo Mágico",
+      "Literatura"
+    ]
+  },
+  {
+    "nome": "Atomic Habits",
+    "descricao": "Um guia prático e comprovado para construir bons hábitos e quebrar os maus, baseado em melhorias minúsculas (átomos de hábito).",
+    "autor": "James Clear",
+    "data_lancamento": "2018",
+    "link": "https://www.exemplo.com/atomichabits",
+    "imagem": "img/Atomic_Habits.webp",
+    "tags": [
+      "Autoajuda",
+      "Produtividade",
+      "Hábitos",
+      "Desenvolvimento Pessoal"
+    ]
+  },
+  {
+    "nome": "Dune (Duna)",
+    "descricao": "Ambientado em um futuro distante e feudal, é a história de Paul Atreides e sua família, que assumem o controle do planeta deserto Arrakis, a única fonte de uma especiaria vital.",
+    "autor": "Frank Herbert",
+    "data_lancamento": "1965",
+    "link": "https://www.exemplo.com/dune",
+    "imagem": "img/Dune_(Duna).jpeg",
+    "tags": [
+      "Ficção Científica",
+      "Épico",
+      "Aventura",
+      "Política"
+    ]
+  },
+  {
+    "nome": "Os Sete Hábitos das Pessoas Altamente Eficazes",
+    "descricao": "Um dos livros de autoajuda mais influentes, focado na mudança de paradigma para alcançar a eficácia pessoal e profissional através de princípios.",
+    "autor": "Stephen R. Covey",
+    "data_lancamento": "1989",
+    "link": "https://www.exemplo.com/ossetehábitos",
+    "imagem": "img/Os_Sete_Hábitos_das_Pessoas_Altamente_Eficazes.jpeg",
+    "tags": [
+      "Autoajuda",
+      "Liderança",
+      "Produtividade",
+      "Negócios"
+    ]
+  },
+  {
+    "nome": "Admirável Mundo Novo",
+    "descricao": "Uma distopia futurista onde a humanidade é controlada por meio de condicionamento, engenharia genética e drogas de felicidade obrigatórias.",
+    "autor": "Aldous Huxley",
+    "data_lancamento": "1932",
+    "link": "https://www.exemplo.com/admiravelmundonovo",
+    "imagem": "img/Admirável_Mundo_Novo.jpg",
+    "tags": [
+      "Ficção",
+      "Distopia",
+      "Clássico",
+      "Filosofia"
+    ]
+  },
+  {
+    "nome": "Mindset: A Nova Psicologia do Sucesso",
+    "descricao": "A psicóloga Carol Dweck argumenta que o sucesso não é determinado apenas por talento, mas sim pela mentalidade que adotamos: fixa ou de crescimento.",
+    "autor": "Carol S. Dweck",
+    "data_lancamento": "2006",
+    "link": "https://www.exemplo.com/mindset",
+    "imagem": "img/Mindset_A_Nova_Psicologia_do_Sucesso.jpeg",
+    "tags": [
+      "Psicologia",
+      "Autoajuda",
+      "Crescimento",
+      "Educação"
+    ]
+  },
+  {
+    "nome": "O Hobbit",
+    "descricao": "A jornada de Bilbo Bolseiro, um hobbit pacato que se junta a anões e a um mago em uma aventura épica para recuperar um tesouro guardado por um dragão.",
+    "autor": "J.R.R. Tolkien",
+    "data_lancamento": "1937",
+    "link": "https://www.exemplo.com/ohobbit",
+    "imagem": "img/O_Hobbit.jpg",
+    "tags": [
+      "Fantasia",
+      "Aventura",
+      "Ficção",
+      "Literatura Juvenil"
+    ]
+  },
+  {
+    "nome": "Como Fazer Amigos e Influenciar Pessoas",
+    "descricao": "Um livro atemporal que oferece conselhos sobre comunicação eficaz, liderança e técnicas para lidar com pessoas e ser mais persuasivo.",
+    "autor": "Dale Carnegie",
+    "data_lancamento": "1936",
+    "link": "https://www.exemplo.com/comofazeramigos",
+    "imagem": "img/Como_Fazer_Amigos_e_Influenciar_Pessoas.webp",
+    "tags": [
+      "Autoajuda",
+      "Comunicação",
+      "Relacionamentos",
+      "Carreira"
+    ]
+  },
+  {
+    "nome": "O Ladrão de Raios (Percy Jackson)",
+    "descricao": "Primeiro livro da série Percy Jackson, introduzindo o jovem que descobre ser um semideus, filho de Poseidon, e deve provar sua inocência após o roubo do raio mestre de Zeus.",
+    "autor": "Rick Riordan",
+    "data_lancamento": "2005",
+    "link": "https://www.exemplo.com/ladrãoderaios",
+    "imagem": "img/O_Ladrão_de_Raios_(Percy_Jackson).webp",
+    "tags": [
+      "Ficção",
+      "Mitologia",
+      "Aventura",
+      "Jovem Adulto"
+    ]
+  },
+  {
+    "nome": "Essencialismo",
+    "descricao": "O caminho para fazer menos, mas melhor. Ajuda os leitores a identificar o que é crucial e a eliminar o que não é, a fim de recuperar o controle de suas escolhas.",
+    "autor": "Greg McKeown",
+    "data_lancamento": "2014",
+    "link": "https://www.exemplo.com/essencialismo",
+    "imagem": "img/Essencialismo.webp",
+    "tags": [
+      "Autoajuda",
+      "Produtividade",
+      "Minimalismo",
+      "Gestão de Tempo"
+    ]
+  },
+  {
+    "nome": "Crime e Castigo",
+    "descricao": "Um clássico russo sobre o estudante Raskólnikov que comete um assassinato em busca de provar uma teoria moral e depois lida com a culpa e a redenção.",
+    "autor": "Fiódor Dostoiévski",
+    "data_lancamento": "1866",
+    "link": "https://www.exemplo.com/crimeecastigo",
+    "imagem": "img/Crime_e_Castigo.webp",
+    "tags": [
+      "Ficção",
+      "Clássico",
+      "Filosofia",
+      "Drama",
+      "Psicológico"
+    ]
+  },
+  {
+    "nome": "Pai Rico, Pai Pobre",
+    "descricao": "Ensina sobre a importância da educação financeira, como fazer o dinheiro trabalhar para você e as diferenças de mentalidade entre ricos e pobres.",
+    "autor": "Robert T. Kiyosaki",
+    "data_lancamento": "1997",
+    "link": "https://www.exemplo.com/pairicopaipobre",
+    "imagem": "img/Pai_Rico,_Pai_Pobre.png",
+    "tags": [
+      "Finanças",
+      "Autoajuda",
+      "Investimentos",
+      "Negócios"
+    ]
+  },
+  {
+    "nome": "O Código Da Vinci",
+    "descricao": "Um thriller de mistério que segue o simbologista Robert Langdon em uma caçada por Paris, desvendando segredos históricos e religiosos ligados ao Santo Graal.",
+    "autor": "Dan Brown",
+    "data_lancamento": "2003",
+    "link": "https://www.exemplo.com/codigodavinci",
+    "imagem": "img/O_Código_Da_Vinci.jpg",
+    "tags": [
+      "Ficção",
+      "Suspense",
+      "Mistério",
+      "Thriller"
+    ]
+  },
+  {
+    "nome": "A Coragem de Ser Imperfeito",
+    "descricao": "Brené Brown discute a importância da vulnerabilidade, da vergonha e da coragem para viver uma vida plena, abraçando nossas imperfeições.",
+    "autor": "Brené Brown",
+    "data_lancamento": "2010",
+    "link": "https://www.exemplo.com/coragemdeserimperfeito",
+    "imagem": "img/A_Coragem_de_Ser_Imperfeito.jpg",
+    "tags": [
+      "Autoajuda",
+      "Psicologia",
+      "Vulnerabilidade",
+      "Emoções"
+    ]
+  },
+  {
+    "nome": "O Guia do Mochileiro das Galáxias",
+    "descricao": "Uma comédia de ficção científica que começa com a destruição da Terra e acompanha as aventuras intergalácticas do último humano, Arthur Dent.",
+    "autor": "Douglas Adams",
+    "data_lancamento": "1979",
+    "link": "https://www.exemplo.com/guiadomochileiro",
+    "imagem": "img/O_Guia_do_Mochileiro_das_Galáxias.webp",
+    "tags": [
+      "Ficção Científica",
+      "Humor",
+      "Aventura",
+      "Sátira"
+    ]
+  },
+  {
+    "nome": "O Milagre da Manhã",
+    "descricao": "Promove o conceito de acordar cedo e dedicar-se a seis práticas matinais essenciais (SAVERS) para transformar a vida e alcançar o potencial máximo.",
+    "autor": "Hal Elrod",
+    "data_lancamento": "2012",
+    "link": "https://www.exemplo.com/milagrodamanha",
+    "imagem": "img/O_Milagre_da_Manhã.jpg",
+    "tags": [
+      "Autoajuda",
+      "Motivação",
+      "Rotina",
+      "Desenvolvimento Pessoal"
+    ]
+  },
+  {
+    "nome": "A Garota no Trem",
+    "descricao": "Um suspense psicológico onde uma mulher, Rachel, se envolve na investigação do desaparecimento de uma vizinha que ela observava diariamente de seu trem.",
+    "autor": "Paula Hawkins",
+    "data_lancamento": "2015",
+    "link": "https://www.exemplo.com/agarotanotrem",
+    "imagem": "img/A_Garota_no_Trem.jpg",
+    "tags": [
+      "Ficção",
+      "Suspense",
+      "Thriller",
+      "Mistério"
+    ]
+  },
+  {
+    "nome": "Quem Pensa Enriquece",
+    "descricao": "Baseado em entrevistas com milionários, este livro destila princípios de sucesso e riqueza, focando no poder do pensamento e da persistência.",
+    "autor": "Napoleon Hill",
+    "data_lancamento": "1937",
+    "link": "https://www.exemplo.com/quempensaenriquece",
+    "imagem": "img/Quem_Pensa_Enriquece.webp",
+    "tags": [
+      "Autoajuda",
+      "Sucesso",
+      "Motivação",
+      "Negócios"
+    ]
+  },
+  {
+    "nome": "Box 21",
+    "descricao": "Um thriller policial sueco que mergulha no submundo do tráfico humano e prostituição, com foco na detetive Ewert Grens.",
+    "autor": "Anders Roslund e Börge Hellström",
+    "data_lancamento": "2005",
+    "link": "https://www.exemplo.com/box21",
+    "imagem": "img/Box_21.jpg",
+    "tags": [
+      "Ficção",
+      "Thriller",
+      "Crime",
+      "Suspense Nórdico"
+    ]
+  },
+  {
+    "nome": "A Biblioteca da Meia-Noite",
+    "descricao": "Uma jovem insatisfeita tem a chance de visitar uma biblioteca que contém infinitos livros, cada um representando uma vida diferente que ela poderia ter vivido.",
+    "autor": "Matt Haig",
+    "data_lancamento": "2020",
+    "link": "https://www.exemplo.com/bibliotecadameianoite",
+    "imagem": "img/A_Biblioteca_da_Meia-Noite.jpg",
+    "tags": [
+      "Ficção",
+      "Autoajuda",
+      "Existencialismo",
+      "Fantasia"
+    ]
+  }
+]

@@ -1,0 +1,248 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap'); /* Importa a fonte 'Quicksand' do Google Fonts */
+
+* {
+    box-sizing: border-box; /* Garante que padding e border sejam incluídos na largura/altura total do elemento */
+}
+
+:root {
+    --primary-color: #8ab4f8; /* Define uma variável para a cor primária */
+    --secondary-color: #e8eaed; /* Define uma variável para a cor secundária */
+    --tertiary-color: #9aa0a6; /* Define uma variável para a cor terciária */
+    --bg-color: #202124; /* Define uma variável para a cor de fundo */
+}
+
+body {
+    margin: 0; /* Remove a margem padrão do corpo da página */
+    background: var(--bg-color); /* Define a cor de fundo usando a variável --bg-color */
+    color: var(--secondary-color); /* Define a cor do texto usando a variável --secondary-color */
+    font-family: "Quicksand", sans-serif; /* Define a família da fonte para todo o corpo */
+}
+
+header {
+    padding: 2rem 1rem; /* Define o preenchimento interno (superior/inferior, esquerda/direita) */
+    display: flex; /* Usa flexbox para organizar os itens */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    justify-content: space-around; /* Distribui o espaço entre os itens horizontalmente */
+    position: sticky; /* Torna o cabeçalho "grudento" ao rolar */
+    top: 0; /* Fixa o cabeçalho no topo da tela */
+    background: var(--bg-color); /* Define a cor de fundo do cabeçalho */
+    z-index: 10; /* Define a ordem de empilhamento para que o cabeçalho fique acima de outros elementos */
+    border-bottom: 1px solid var(--bg-color); /* Adiciona uma borda inferior */
+    gap: 1rem; /* Define o espaçamento entre os itens flexíveis */
+}
+
+header h1 {
+    font-size: 1.8rem; /* Aumenta o tamanho da fonte para o título h1 */
+    margin: 0; /* Remove a margem padrão do h1 */
+    font-weight: 700; /* Deixa a fonte mais espessa (negrito) */
+    white-space: nowrap; /* Impede que o texto quebre em várias linhas */
+    color: var(--primary-color); /* Usa a cor de destaque do projeto */
+    letter-spacing: 1.5px; /* Adiciona um espaçamento entre as letras */
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5); /* Adiciona uma sombra sutil ao texto */
+}
+
+div input {
+    padding: 0.375rem 0.75rem; /* Define o preenchimento interno do input */
+    border-radius: 1rem; /* Arredonda as bordas do input */
+    border: 1px solid var(--tertiary-color); /* Adiciona uma borda com a cor terciária */
+    background: var(--bg-color); /* Define a cor de fundo do input */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-size: 1.5rem; /* Define o tamanho da fonte do texto no input */
+    transition: all 0.2s ease; /* Adiciona uma transição suave para todas as propriedades */
+    width: 30rem; /* Define a largura do input */
+    color: var(--secondary-color); /* Define a cor do texto digitado */
+    margin-right: .5rem; /* Adiciona uma margem à direita */
+}
+
+div input::placeholder {
+    font-size: 1.2rem; /* Define o tamanho da fonte do placeholder */
+    font-weight: 300; /* Define a espessura da fonte do placeholder */
+    color: var(--tertiary-color); /* Define a cor do placeholder */
+}
+
+div input:focus {
+    outline: none; /* Remove o contorno padrão ao focar no input */
+    border-color: var(--bg-color); /* Altera a cor da borda ao focar */
+    box-shadow: 0 0 0 0.1rem var(--tertiary-color); /* Adiciona uma sombra ao focar */
+}
+
+#botao-busca {
+    padding: 1rem 2rem; /* Define o preenchimento interno do botão */
+    border-radius: 1rem; /* Arredonda as bordas do botão */
+    border: none; /* Remove a borda padrão do botão */
+    cursor: pointer; /* Altera o cursor para um ponteiro ao passar sobre o botão */
+    font-family: inherit; /* Herda a família da fonte do elemento pai */
+    font-weight: 500; /* Define a espessura da fonte */
+    font-size: 1rem; /* Define o tamanho da fonte do texto do botão */
+    white-space: nowrap; /* Impede que o texto do botão quebre em várias linhas */
+    transition: background-color 0.2s ease, color 0.2s ease; /* Adiciona transição suave para cor de fundo e cor do texto */
+    background-color: var(--bg-color); /* Define a cor de fundo do botão */
+    color: var(--secondary-color); /* Define a cor do texto do botão */
+    border: 1px solid var(--bg-color); /* Adiciona uma borda com a cor de fundo */
+}
+
+#botao-busca:hover {
+    background-color: var(--primary-color); /* Altera a cor de fundo ao passar o mouse */
+    color: var(--bg-color); /* Altera a cor do texto ao passar o mouse */
+    box-shadow: 0 0 0 0.1rem var(--primary-color); /* Adiciona uma sombra ao passar o mouse */
+}
+
+#botao-busca:active {
+    transform: scale(0.98); /* Reduz ligeiramente o tamanho do botão ao ser clicado */
+}
+
+main {
+    overflow-y: scroll; /* Adiciona uma barra de rolagem vertical se o conteúdo exceder a altura */
+    max-width: 80rem; /* Define a largura máxima do conteúdo principal */
+    margin: 0 auto; /* Centraliza o conteúdo principal horizontalmente */
+    margin-top: 2rem; /* Adiciona uma margem superior */
+    height: calc(100vh - 10rem - 4rem); /* Define a altura do conteúdo principal, subtraindo o cabeçalho e rodapé */
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    padding: 1rem;
+}
+
+article {
+    background: #2d2e30; /* Adiciona uma cor de fundo ao card */
+    border-radius: 8px; /* Arredonda as bordas do card */
+    padding: 1rem; /* Adiciona preenchimento interno */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Adiciona uma sombra suave */
+    transition: transform 0.2s ease, box-shadow 0.2s ease; /* Adiciona uma transição suave */
+    width: 320px; /* Define uma largura fixa para os cards */
+    display: flex;
+    flex-direction: column;
+}
+
+article:hover {
+    transform: translateY(-5px); /* Eleva o card ao passar o mouse */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* Aumenta a sombra no hover */
+    cursor: pointer; /* Altera o cursor para um ponteiro */
+}
+
+article h2 {
+    font-size: 1.2rem; /* Ajusta o tamanho da fonte do título */
+    margin: 0.5rem 0;
+    color: var(--primary-color); /* Define a cor do texto usando a variável --primary-color */
+}
+
+article p {
+    margin: 0.5rem 0; /* Define a margem superior/inferior e remove a lateral */
+    line-height: 1.6; /* Define a altura da linha para o texto */
+    font-size: 1rem; /* Define o tamanho da fonte */
+    margin-bottom: 0.5rem; /* Adiciona uma margem inferior */
+    color: var(--secondary-color); /* Define a cor do texto usando a variável --secondary-color */
+}
+
+article p strong {
+    color: var(--tertiary-color); /* Define a cor do texto em negrito usando a variável --tertiary-color */
+    font-weight: 400; /* Define a espessura da fonte */
+}
+
+article a {
+    color: var(--primary-color); /* Define a cor do link usando a variável --primary-color */
+    text-decoration: none; /* Remove o sublinhado padrão do link */
+    font-weight: 200; /* Define a espessura da fonte */
+}
+
+article a:hover {
+    text-decoration: underline; /* Adiciona um sublinhado ao passar o mouse sobre o link */
+}
+
+article img {
+    width: 100%; /* A imagem ocupa toda a largura do card */
+    height: 250px; /* Define uma altura fixa para a imagem */
+    object-fit: cover; /* Faz a imagem cobrir o espaço sem distorcer */
+    border-radius: 4px; /* Arredonda as bordas da imagem */
+    margin-bottom: 1rem; /* Adiciona uma margem inferior */
+}
+.footer {
+    position: absolute; /* Posiciona o rodapé de forma absoluta */
+    bottom: 0; /* Fixa o rodapé na parte inferior da página */
+    left: 0; /* Alinha o rodapé à esquerda */
+    width: 100%; /* Ocupa a largura total da página */
+    color: var(--tertiary-color); /* Define a cor do texto do rodapé */
+    background-color: var(--bg-color); /* Define a cor de fundo do rodapé */
+    padding: 15px 20px; /* Define o preenchimento interno do rodapé */
+    border-top: 1px solid #3c4043; /* Adiciona uma borda superior */
+    font-size: 0.8rem; /* Define o tamanho da fonte do rodapé */
+}
+
+.footer-location {
+    color: #9aa0a6; /* Define a cor do texto da localização no rodapé */
+    margin-bottom: 10px; /* Adiciona uma margem inferior */
+}
+
+.footer-links {
+    list-style: none; /* Remove os marcadores de lista */
+    display: flex; /* Usa flexbox para organizar os links */
+    flex-wrap: wrap; /* Permite que os links quebrem para a próxima linha se não houver espaço */
+    justify-content: center; /* Centraliza os links horizontalmente */
+    gap: 15px; /* Define o espaçamento entre os links */
+}
+
+.footer-links a {
+    color: var(--secondary-color); /* Define a cor dos links do rodapé */
+    text-decoration: none; /* Remove o sublinhado padrão dos links */
+    transition: color 0.2s; /* Adiciona uma transição suave para a cor do link */
+}
+
+.footer-links a:hover {
+    color: var(--accent-color); /* Altera a cor do link ao passar o mouse (variável --accent-color não definida, pode ser um erro ou intencional) */
+}
+
+@media (max-width: 768px) {
+    header { /* Estilos aplicados quando a largura da tela é no máximo 768px */
+        flex-direction: column;
+        padding: 1rem; /* Reduz o preenchimento do cabeçalho */
+        gap: 1rem;
+    }
+
+    header h1 {
+        text-align: center;
+    }
+
+    div input {
+        width: 100%; /* Input ocupa a largura disponível */
+        font-size: 1.2rem;
+    }
+
+    header div {
+        width: 90%;
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    main {
+        height: auto; /* Permite que o conteúdo principal cresça conforme necessário */
+        padding: 0 1rem;
+    }
+
+    article:hover {
+        transform: none; /* Remove a transformação de escala ao passar o mouse em telas menores */
+    }
+
+    #botao-busca {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    article {
+        width: 100%; /* Card ocupa toda a largura em telas muito pequenas */
+    }
+
+    header div {
+        width: 100%;
+    }
+
+    .footer {
+        display: none; /* Oculta o rodapé em telas muito pequenas */
+    }
+
+}
